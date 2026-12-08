@@ -209,10 +209,3 @@
 
 ---
 
-### 👥 My Circle
-
-| Ph.D. Advisor | Close Collaborator |
-| --- | --- |
-| [Jie Qin](https://sites.google.com/site/firmamentqj/) · NUAA | [Haoran Duan](https://haoranduan.com/) · Tsinghua University |
-
-

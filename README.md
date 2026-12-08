@@ -19,6 +19,9 @@
 ### 🔥 News
 
 <ul>
+  <li>2026.12: 🎉 We released <a href="https://gdwang08.github.io/mt-hoi/"><b>MT-HOI</b></a>, a technical report on egocentric motion–tactile data.
+    <img src="se7fw-x7o1t.png" alt="Meituan logo" height="20" />
+    <a href="https://arxiv.org/pdf/2612.07365"><img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" /></a></li>
    <li>2026.09: 💼 Algorithm Intern at <b>Meituan</b> (Beijing HQ) <img src="se7fw-x7o1t.png" alt="meituan_icon" style="height:1.2em; vertical-align:bottom; display:inline; border:none;" /> </li>
    <li>2026.05: 🎉 My work has been selected as a poster presentation at <b>VALSE 2026</b>
     <img src="https://img.shields.io/badge/VALSE-2026-green?style=flat" alt="VALSE 2026" /></li>
@@ -76,6 +79,23 @@
       <a href="https://arxiv.org/pdf/2512.07345"><img src="https://img.shields.io/badge/arXiv-2512.07345-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv:2512.07345" /></a>
       <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37470"><img src="https://img.shields.io/badge/AAAI%20Official-10.1609%2Faaai.v40i7.37470-blue?style=flat" alt="AAAI Official" /></a>
       <a href="https://github.com/kimslong/AAAI26-TDAttn"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="30%" align="left">
+      <img src="MTHOI.png" alt="MT-HOI benchmark poster" width="100%" />
+    </td>
+    <td align="left">
+      <img src="se7fw-x7o1t.png" alt="Meituan logo" height="60" /><br/><br/>
+      <img src="https://img.shields.io/badge/TECHNICAL_REPORT-2ea44f?style=flat" alt="Technical Report" /><br/>
+      <b>MT-HOI: An Egocentric Motion–Tactile Benchmark for Hand–Object Interaction</b><br/>
+      <span>Authors: Weijin Lv, Chaozheng Guo, Guodong Wang, Yuqi Jiang, Yunlong Zhang, Siyou Tang, Xichen Zhang, Huilin Li, Zhe Xin, Jiacheng Liu, <b>Shilong Jin</b>, Xiangyi Zheng, You Sun, Mengxin Pei, Li Zeng, Jialun Zhang, Xinmin Liu, Junjie Liu, Yinian Mao</span><br/>
+      <a href="https://arxiv.org/pdf/2612.07365"><img src="https://img.shields.io/badge/arXiv-2612.07365-b31b1b?style=flat&logo=arxiv&logoColor=white" alt="arXiv: 2612.07365" /></a>
+      <a href="https://gdwang08.github.io/mt-hoi/"><img src="https://img.shields.io/badge/Project_Page-blue?style=flat" alt="Project page" /></a>
+      <a href="https://github.com/gdwang08/mt-hoi"><img src="https://img.shields.io/badge/Repo-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub repository" /></a>
     </td>
   </tr>
 </table>
@@ -187,5 +207,12 @@
   </tr> 
 </table>
 
+---
+
+### 👥 My Circle
+
+| Ph.D. Advisor | Close Collaborator |
+| --- | --- |
+| [Jie Qin](https://sites.google.com/site/firmamentqj/) · NUAA | [Haoran Duan](https://haoranduan.com/) · Tsinghua University |
 
 
